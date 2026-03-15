@@ -1,0 +1,50 @@
+# ============================================
+#  .gitignore - ComptaSaaS OHADA (Multi-tenant)
+# ============================================
+
+# --- Dépendances Composer (à regénérer avec "composer install") ---
+vendor/
+
+# --- Fichiers de config sensibles (contiennent les identifiants DB) ---
+# Dupliquer en config/database.example.php avant de commiter
+# config/database.php
+# config/config.php
+
+# --- Storage : fichiers générés et uploads ---
+storage/
+!storage/.gitkeep
+
+# --- Dumps et migrations de données ---
+*.sql
+database/backups/
+
+# --- Fichiers de log ---
+*.log
+logs/
+
+# --- Cache applicatif ---
+cache/
+tmp/
+temp/
+
+# --- Fichiers uploadés par les utilisateurs ---
+public/uploads/
+assets/uploads/
+
+# --- Variables d'environnement ---
+.env
+.env.local
+.env.production
+
+# --- Fichiers de l'IDE et système ---
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Fichiers temporaires PHP ---
+*.bak
+*.swp
+*.swo
+*~

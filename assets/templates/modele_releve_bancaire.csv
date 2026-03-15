@@ -1,0 +1,8 @@
+Date;Reference;Libelle;Debit;Credit
+15/01/2026;VIR001;Virement client SARL ABC;;500000
+16/01/2026;CHQ123;Paiement fournisseur XYZ;150000;
+17/01/2026;VIR002;Encaissement facture F-2026-001;;250000
+18/01/2026;PRE001;Prélèvement Orange Money;25000;
+20/01/2026;VIR003;Règlement facture fournisseur;320000;
+22/01/2026;DEP001;Dépôt espèces;;100000
+25/01/2026;CHQ456;Paiement loyer bureaux;180000;
